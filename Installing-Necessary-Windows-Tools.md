@@ -114,6 +114,5 @@ Set-ExecutionPolicy Bypass
 In VS Code in the folder you want to clone the git repo to:
 
 ```powershell
-git clone https://github.com/amavankal/pawgo-chatbot-dev.git
+https://github.com/UTDallasEPICS/bvrit.git
 ```
-
