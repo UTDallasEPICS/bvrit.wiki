@@ -1,8 +1,6 @@
-# Installing Necessary Tools
+[Windows Instructions](#windows)
 
-[Windows](#windows)
-
-[MacOS](#macos)
+[MacOS Instructions](#macos)
 
 ## Windows
 
