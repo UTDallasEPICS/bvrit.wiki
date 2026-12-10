@@ -2,7 +2,7 @@
 
 [MacOS Instructions](#macos)
 
-## Windows
+# Windows
 
 This section walks you through using the `winget` package manager (Windows' default package manager that comes installed with Windows) to install the necessary tools you'll need to run the commands in the README (i.e. Git and NodeJS), if you don't already have them installed.
 
@@ -10,11 +10,11 @@ It also walks you through installing VS Code, but that is optional.
 
 Once you've got through this section you can follow the How to Run instructions in the README.
 
-### 1. Access your terminal (Admin mode)
+## 1. Access your terminal (Admin mode)
 
 Access your terminal by pressing `Windows Key + R` to open the Run Command, then typing `powershell`, then hitting `Control + Shift + Enter` to go to Powershell **Admin** mode.
 
-### 2. Install VS Code (Optional)
+## 2. Install VS Code (Optional)
 
 <details>
 <summary>
@@ -26,7 +26,7 @@ winget install Microsoft.VisualStudioCode --source winget
 ```
 </details>
 
-### 3. Install Git
+## 3. Install Git
 
 <details>
 <summary>
@@ -46,7 +46,7 @@ git config --global user.email youremail@example.com
 
 </details>
 
-### 4. Install NodeJS (includes `node` and `npm`)
+## 4. Install NodeJS (includes `node` and `npm`)
 
 <details>
 <summary><em>
@@ -62,7 +62,7 @@ winget install OpenJS.NodeJS.LTS --source winget
 ```
 </details>
 
-### 5. Configure PowerShell Execution Policy to run scripts
+## 5. Configure PowerShell Execution Policy to run scripts
 
 If you have not changed your Windows Execution Policy from the default one, you may get the following error when running `npm -v`:
 
@@ -92,17 +92,17 @@ Set-ExecutionPolicy Bypass
 
 Now you're all done! Read the setup instructions in the README to finish project setup :)
 
-## MacOS
+# MacOS
 
 This section walks you through installing Homebrew, Git, and NodeJS so that you have the prerequisite tools installed to follow the README setup instructions.
 
 Once you've got through this section you can follow the How to Run instructions in the README.
 
-### 1. Access your terminal
+## 1. Access your terminal
 
 Access your terminal by pressing `Command + Space` to open Spotlight Search, then typing "Terminal" and opening the Terminal appliation.
 
-### 2. Install Homebrew
+## 2. Install Homebrew
 
 [Homebrew](https://brew.sh/) is one of the most commonly used package managers for macOS (since Mac doesn't have a built-in one like Windows). Paste the official install command into your terminal and hit enter to run it:
 
@@ -110,7 +110,7 @@ Access your terminal by pressing `Command + Space` to open Spotlight Search, the
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 
-### 3. Install and Configure Git
+## 3. Install and Configure Git
 
 Install [Git](https://git-scm.com/) using Homebrew.
 
@@ -125,7 +125,7 @@ git config --global user.name "First Last"
 git config --global user.email youremail@example.com
 ```
 
-### 4. Install NodeJS
+## 4. Install NodeJS
 
 Install [NodeJS](https://nodejs.org/en) using Homebrew.
 
